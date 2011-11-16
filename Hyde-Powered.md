@@ -1,0 +1,27 @@
+# Websites
+
+## Cloud Panic
+- Site: http://cloudpanic.com
+- Source:  https://github.com/tipiirai/cloudpanic
+- Features:
+	* Navigation
+    * Sharing (Twitter / Facebook)
+    * Blockdown 
+
+
+## Vincent Bernat
+- Site: http://luffy.cx
+- Source: https://github.com/vincentbernat/www.luffy.cx
+- Features:
+    * Multilanguage
+    * Blog + Disqus comments
+
+
+## Adam Tindale 
+- Site: http://www.adamtindale.com
+- Source: https://github.com/drart/adamtindale.com
+
+
+## Beverly Moon
+- Site: http://Beverlymoon.com
+- Source: https://github.com/joebadmo/beverlymoon.com
