@@ -1,5 +1,7 @@
 # Hyde Powered
 
+Add your example to the bottom.
+
 ## Cloud Panic
 - Site: http://cloudpanic.com
 - Source:  https://github.com/tipiirai/cloudpanic
@@ -25,3 +27,7 @@
 ## Beverly Moon
 - Site: http://Beverlymoon.com
 - Source: https://github.com/joebadmo/beverlymoon.com
+
+## Jeremy Blanchard
+- Site: http://blanchardjermey.com
+- Source: (coming soon)
