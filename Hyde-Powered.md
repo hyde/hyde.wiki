@@ -1,5 +1,7 @@
 # Hyde Powered
 
+<p class="tip">Add your site or app to the bottom of this list. Please add any features in your source that can serve as an example.<p>
+
 ## Cloud Panic
 - Site: http://cloudpanic.com
 - Source:  https://github.com/tipiirai/cloudpanic
