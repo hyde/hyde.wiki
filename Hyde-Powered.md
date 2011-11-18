@@ -1,14 +1,12 @@
 # Hyde Powered
 
-Add your example to the bottom.
-
 ## Cloud Panic
 - Site: http://cloudpanic.com
 - Source:  https://github.com/tipiirai/cloudpanic
 - Features:
-	* Navigation
+    * Navigation
     * Sharing (Twitter / Facebook)
-    * Blockdown 
+    * Blockdown
 
 
 ## Vincent Bernat
@@ -19,7 +17,7 @@ Add your example to the bottom.
     * Blog + Disqus comments
 
 
-## Adam Tindale 
+## Adam Tindale
 - Site: http://www.adamtindale.com
 - Source: https://github.com/drart/adamtindale.com
 
@@ -28,9 +26,11 @@ Add your example to the bottom.
 - Site: http://Beverlymoon.com
 - Source: https://github.com/joebadmo/beverlymoon
 
+
 ## Jeremy Blanchard
 - Site: http://blanchardjermey.com
 - Source: (coming soon)
+
 
 ## Merlin Rebrović
 - Site: http://merlin.rebrovic.net
