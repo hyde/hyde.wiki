@@ -1,6 +1,6 @@
 # Hyde Powered
 
-<p class="tip">Add your site or app to the bottom of this list. Please add any features in your source that can serve as an example.<p>
+<p class="tip">Add your site or app to the bottom of this list. Please highlight the features in your source that can serve as an example.<p>
 
 ## Cloud Panic
 
