@@ -26,7 +26,7 @@ Add your example to the bottom.
 
 ## Beverly Moon
 - Site: http://Beverlymoon.com
-- Source: https://github.com/joebadmo/beverlymoon.com
+- Source: https://github.com/joebadmo/beverlymoon
 
 ## Jeremy Blanchard
 - Site: http://blanchardjermey.com
