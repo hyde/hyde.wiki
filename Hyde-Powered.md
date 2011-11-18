@@ -3,6 +3,7 @@
 <p class="tip">Add your site or app to the bottom of this list. Please add any features in your source that can serve as an example.<p>
 
 ## Cloud Panic
+
 - Site: http://cloudpanic.com
 - Source:  https://github.com/tipiirai/cloudpanic
 - Features:
@@ -10,30 +11,42 @@
     * Sharing (Twitter / Facebook)
     * Blockdown
 
+<br>
 
 ## Vincent Bernat
+
 - Site: http://luffy.cx
 - Source: https://github.com/vincentbernat/www.luffy.cx
 - Features:
     * Multilanguage
     * Blog + Disqus comments
 
+<br>
 
 ## Adam Tindale
+
 - Site: http://www.adamtindale.com
 - Source: https://github.com/drart/adamtindale.com
 
+<br>
 
 ## Beverly Moon
+
 - Site: http://Beverlymoon.com
 - Source: https://github.com/joebadmo/beverlymoon
 
+<br>
 
 ## Jeremy Blanchard
+
 - Site: http://blanchardjermey.com
 - Source: (coming soon)
 
+<br>
 
 ## Merlin Rebrović
+
 - Site: http://merlin.rebrovic.net
 - Source: https://github.com/merlinrebrovic/merlin.rebrovic.net
+
+<br>
