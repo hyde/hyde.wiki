@@ -50,3 +50,7 @@
 - Source: https://github.com/merlinrebrovic/merlin.rebrovic.net
 
 <br>
+
+## Kwpolska
+- Site: http://kwpolska.tk/
+- Source: https://github.com/Kwpolska/kwsblog
