@@ -40,8 +40,10 @@
 ## Jeremy Blanchard
 
 - Site: http://blanchardjermey.com
-- Source: (coming soon)
-
+- Source: http://github.com/auzigog/hyde-bootstrap
+- Features:
+    * Built with the [hyde-bootstrap](http://github.com/auzigog/hyde-bootstrap) layout that I made
+    * FTP publishing with password prompt
 <br>
 
 ## Merlin Rebrović
