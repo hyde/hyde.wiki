@@ -56,3 +56,14 @@
 ## Kwpolska
 - Site: http://kwpolska.tk/
 - Source: https://github.com/Kwpolska/kwsblog
+
+
+## Lakshmi Vyas
+
+- Site: http://www.lakshmivyas.com
+- Source: https://github.com/lakshmivyas/lakshmivyas.com
+- Features:
+    * Metadata driven sidebar
+    * S3 Publisher
+
+<br>
