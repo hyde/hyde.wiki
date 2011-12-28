@@ -67,3 +67,10 @@
     * S3 Publisher
 
 <br>
+
+## Tim Freeman
+
+- Site: http://www.peakscale.com
+- Features:
+    * Blog
+    * Embedded external content: http://www.peakscale.com/stream/
