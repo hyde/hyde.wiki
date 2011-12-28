@@ -57,6 +57,7 @@
 - Site: http://kwpolska.tk/
 - Source: https://github.com/Kwpolska/kwsblog
 
+<br>
 
 ## Lakshmi Vyas
 
@@ -74,3 +75,5 @@
 - Features:
     * Blog
     * Embedded external content: http://www.peakscale.com/stream/
+
+<br>
