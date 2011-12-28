@@ -99,3 +99,16 @@
 - Site: http://www.boxysean.com
 
 <br>
+
+## Julien Danjou
+
+- Site: http://julien.danjou.info
+- Source: http://git.naquadah.org/?p=~jd/julien.danjou.info.git;a=summary
+- Features:
+    * Navigation
+    * Sharing
+    * Bootstrap (http://twitter.github.com/bootstrap/)
+    * Blog
+    * Tags
+
+<br>
