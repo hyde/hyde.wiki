@@ -94,4 +94,8 @@
     * Metadata driven navbar
     * Mercurial Publishing (https://bitbucket.org/mayo/hyde-ext)
 
+## boxysean
+
+- Site: http://www.boxysean.com
+
 <br>
