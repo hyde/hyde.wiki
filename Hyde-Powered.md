@@ -54,6 +54,7 @@
 <br>
 
 ## Kwpolska
+
 - Site: http://kwpolska.tk/
 - Source: https://github.com/Kwpolska/kwsblog
 
@@ -75,5 +76,12 @@
 - Features:
     * Blog
     * Embedded external content: http://www.peakscale.com/stream/
+
+<br>
+
+## Fernando Paolo
+
+- Site: http://fspaolo.net
+- Source: https://github.com/fspaolo/fspaolo.github.com
 
 <br>
