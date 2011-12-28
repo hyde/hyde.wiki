@@ -85,3 +85,13 @@
 - Source: https://github.com/fspaolo/fspaolo.github.com
 
 <br>
+
+## Mayo Jordanov
+
+- Site: http://www.oyam.ca
+- Source: https://bitbucket.org/mayo/oyam.ca/src
+- Features:
+    * Metadata driven navbar
+    * Mercurial Publishing (https://bitbucket.org/mayo/hyde-ext)
+
+<br>
