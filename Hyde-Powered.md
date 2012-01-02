@@ -118,3 +118,16 @@
 - Site: http://www.prism.gatech.edu/~bkacar3
 
 <br>
+
+## Anselm Levskaya
+
+- Site: http://ontologicalwarfare.com
+- Source: https://github.com/levskaya/OW
+- Features:
+    * TeX/Mathjax integration for mathematics
+    * Server-side LaTeX rendering for math in RSS feeds
+    * custom jinja2 filters for altering content to make sensible full RSS feeds
+    * a few other custom markdown filters for margin notes, superscript, etc.
+
+<br>
+
