@@ -148,3 +148,8 @@
 ## Massive Scale
 
 - Site: http://massivescale.net/
+
+## The Los Angeles Times Data Desk index and blog
+
+- Index: http://datadesk.latimes.com/
+- Blog: http://datadesk.latimes.com/posts/
