@@ -155,3 +155,14 @@
 
 - Index: http://datadesk.latimes.com/
 - Blog: http://datadesk.latimes.com/posts/
+
+## Felix Leong's My Take in Life
+
+- Site: http://felixleong.com/
+- Source: http://github.com/felixleong/felixleong.com
+- Workflow and my current setup: http://felixleong.com/blog/2012/01/workflow-and-tools-to-maintain-a-hyde-blog-featuring-jenkins
+- Features:
+    * Tag cloud
+    * Workflow post (see above) demonstrate the usage of Pygment syntax highlighting within Markdown
+    * Script to auto-format a text file to a Hyde post with meta-data
+    * Social media sharing (implemented as a macro)
