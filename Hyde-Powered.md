@@ -176,3 +176,11 @@
 - Source: https://bitbucket.org/earnubs/carisenda/src
 
 <br>
+
+## Philippe Strauss
+
+- Site: http://www.philou.ch/
+- Features:
+    * reStructuredText + Meta only blogging
+
+<br>
