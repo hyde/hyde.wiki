@@ -169,3 +169,10 @@
     * Script to auto-format a text file to a Hyde post with meta-data
     * Social media sharing (implemented as a macro)
     * Sitemap
+
+## Carisenda
+
+- Site: http://carisenda.com/
+- Source: https://bitbucket.org/earnubs/carisenda/src
+
+<br>
