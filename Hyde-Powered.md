@@ -184,3 +184,16 @@
     * reStructuredText + Meta only blogging
 
 <br>
+
+## J. Seabold
+
+- Site: http://jseabold.net
+- Source:  https://github.com/jseabold/jseabold.github.com
+- Features:
+    * Blog, Disqus comments, tags, atom feed, tag word cloud
+    * TeX/Mathjax integration
+    * jinja2 filter that embeds an IPython interpreter (my Hyde fork)
+    * Publish and blog-post formatting scripts
+    * Social media sharing
+
+<br>
