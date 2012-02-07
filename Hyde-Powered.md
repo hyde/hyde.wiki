@@ -156,7 +156,7 @@
 - Index: http://datadesk.latimes.com/
 - Blog: http://datadesk.latimes.com/posts/
 
-<br>
+<br><br>
 
 ## Felix Leong – My Take in Life
 
@@ -169,6 +169,8 @@
     * Script to auto-format a text file to a Hyde post with meta-data
     * Social media sharing (implemented as a macro)
     * Sitemap
+
+<br>
 
 ## Carisenda
 
