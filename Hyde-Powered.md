@@ -190,7 +190,7 @@
 ## J. Seabold
 
 - Site: http://jseabold.net
-- Source:  https://github.com/jseabold/jseabold.github.com
+- Source: https://github.com/jseabold/jseabold.github.com
 - Features:
     * Blog, Disqus comments, tags, atom feed, tag word cloud
     * TeX/Mathjax integration
@@ -210,5 +210,3 @@
     * Sharing (Twitter / Facebook / Google Plus)
     * Slideshow
     * Multilanguage (not yet, but in a couple of weeks)
-
-<br>
