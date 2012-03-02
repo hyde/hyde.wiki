@@ -199,3 +199,16 @@
     * Social media sharing
 
 <br>
+
+## e-cidadania
+
+- Site: http://ecidadania.org
+- Source: https://github.com/cidadania/e-cidadania-website
+- Uses: Bootstrap 2.0
+- Features:
+    * Navigation
+    * Sharing (Twitter / Facebook / Google Plus)
+    * Slideshow
+    * Multilanguage (not yet, but in a couple of weeks)
+
+<br>
