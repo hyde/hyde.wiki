@@ -210,3 +210,12 @@
     * Sharing (Twitter / Facebook / Google Plus)
     * Slideshow
     * Multilanguage (not yet, but in a couple of weeks)
+
+<br>
+
+## Eugen Kiss
+
+- Site: http://www.eugenkiss.com
+- Uses: Bootstrap 2.0
+- Features:
+    * Blog, Disqus comments, tags, atom feed, tag list
