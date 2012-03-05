@@ -1,6 +1,9 @@
 # Hyde Powered
 
-<p class="tip">Add your site or app to the bottom of this list. Please highlight the features in your source that can serve as an example.<p>
+<p class="tip">
+Add your site or app to the bottom of this list. Please 
+highlight the features in your source that can serve as an example.
+<p>
 
 ## Cloud Panic
 
@@ -11,7 +14,7 @@
     * Sharing (Twitter / Facebook)
     * Blockdown
 
-<br>
+***
 
 ## Vincent Bernat
 
@@ -21,21 +24,21 @@
     * Multilanguage
     * Blog + Disqus comments
 
-<br>
+***
 
 ## Adam Tindale
 
 - Site: http://www.adamtindale.com
 - Source: https://github.com/drart/adamtindale.com
 
-<br>
+***
 
 ## Beverly Moon
 
 - Site: http://Beverlymoon.com
 - Source: https://github.com/joebadmo/beverlymoon
 
-<br>
+***
 
 ## Jeremy Blanchard
 
@@ -44,21 +47,22 @@
 - Features:
     * Built with the [hyde-bootstrap](http://github.com/auzigog/hyde-bootstrap) layout that I made
     * FTP publishing with password prompt
-<br>
+
+***
 
 ## Merlin Rebrović
 
 - Site: http://merlin.rebrovic.net
 - Source: https://github.com/merlinrebrovic/merlin.rebrovic.net
 
-<br>
+***
 
 ## Kwpolska
 
 - Site: http://kwpolska.tk/
 - Source: https://github.com/Kwpolska/kwsblog
 
-<br>
+***
 
 ## Lakshmi Vyas
 
@@ -68,7 +72,7 @@
     * Metadata driven sidebar
     * S3 Publisher
 
-<br>
+***
 
 ## Tim Freeman
 
@@ -77,14 +81,14 @@
     * Blog
     * Embedded external content: http://www.peakscale.com/stream/
 
-<br>
+***
 
 ## Fernando Paolo
 
 - Site: http://fspaolo.net
 - Source: https://github.com/fspaolo/fspaolo.github.com
 
-<br>
+***
 
 ## Mayo Jordanov
 
@@ -94,11 +98,13 @@
     * Metadata driven navbar
     * Mercurial Publishing (https://bitbucket.org/mayo/hyde-ext)
 
+***
+
 ## boxysean
 
 - Site: http://www.boxysean.com
 
-<br>
+***
 
 ## Julien Danjou
 
@@ -111,13 +117,13 @@
     * Blog
     * Tags
 
-<br>
+***
 
 ## Betül Arslan
 
 - Site: http://www.prism.gatech.edu/~bkacar3
 
-<br>
+***
 
 ## Anselm Levskaya
 
@@ -129,34 +135,34 @@
     * custom jinja2 filters for altering content to make sensible full RSS feeds
     * a few other custom markdown filters for margin notes, superscript, etc.
 
-<br>
+***
 
 ## Trae Blain
 
 - Site: http://traeblain.com
 - Source: https://github.com/traeblain/traeblain.com
 
-<br>
+***
 
 ## Idan Kamara
 
 - Site: http://aleph.nu
 - Source: https://bitbucket.org/idank/site
 
-<br>
+***
 
 ## Massive Scale
 
 - Site: http://massivescale.net/
 
-<br>
+***
 
 ## The Los Angeles Times Data Desk index and blog
 
 - Index: http://datadesk.latimes.com/
 - Blog: http://datadesk.latimes.com/posts/
 
-<br><br>
+***
 
 ## Felix Leong – My Take in Life
 
@@ -170,14 +176,14 @@
     * Social media sharing (implemented as a macro)
     * Sitemap
 
-<br>
+***
 
 ## Carisenda
 
 - Site: http://carisenda.com/
 - Source: https://bitbucket.org/earnubs/carisenda/src
 
-<br>
+***
 
 ## Philippe Strauss
 
@@ -185,7 +191,8 @@
 - Features:
     * reStructuredText + Meta only blogging
 
-<br>
+***
+
 
 ## J. Seabold
 
@@ -198,6 +205,7 @@
     * Publish and blog-post formatting scripts
     * Social media sharing
 
+***
 <br>
 
 ## e-cidadania
@@ -211,7 +219,7 @@
     * Slideshow
     * Multilanguage (not yet, but in a couple of weeks)
 
-<br>
+***
 
 ## Eugen Kiss
 
@@ -219,3 +227,5 @@
 - Uses: Bootstrap 2.0
 - Features:
     * Blog, Disqus comments, tags, atom feed, tag list
+
+***
