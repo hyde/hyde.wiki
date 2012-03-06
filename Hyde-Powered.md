@@ -215,9 +215,10 @@ highlight the features in your source that can serve as an example.
 - Uses: Bootstrap 2.0
 - Features:
     * Navigation
-    * Sharing (Twitter / Facebook / Google Plus)
+    * Sharing (Twitter / Facebook)
     * Slideshow
-    * Multilanguage (not yet, but in a couple of weeks)
+    * Multilanguage (english, spanish, galician)
+    * Blog
 
 ***
 
