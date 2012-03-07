@@ -230,3 +230,10 @@ highlight the features in your source that can serve as an example.
     * Blog, Disqus comments, tags, atom feed, tag list
 
 ***
+
+## Mike Johnson
+
+- Site: http://www.mrj0.com
+- Uses: 1140 grid
+- Features:
+    * Blog, Disqus comments, pagination, atom feed
