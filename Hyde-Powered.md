@@ -42,7 +42,7 @@ highlight the features in your source that can serve as an example.
 
 ## Jeremy Blanchard
 
-- Site: http://blanchardjermey.com
+- Site: http://blanchardjeremy.com
 - Source: http://github.com/auzigog/hyde-bootstrap
 - Features:
     * Built with the [hyde-bootstrap](http://github.com/auzigog/hyde-bootstrap) layout that I made
