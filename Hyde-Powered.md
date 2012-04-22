@@ -243,5 +243,5 @@ highlight the features in your source that can serve as an example.
 ## GRNET cloud software
 
 - Site: https://docs.dev.grnet.gr/
-- Uses: Bootstrap
+- Uses: Bootstrap 2.0
 
