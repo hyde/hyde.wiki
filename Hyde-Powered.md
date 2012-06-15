@@ -206,7 +206,6 @@ highlight the features in your source that can serve as an example.
     * Social media sharing
 
 ***
-<br>
 
 ## e-cidadania
 
