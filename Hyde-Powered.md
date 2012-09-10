@@ -137,13 +137,6 @@ highlight the features in your source that can serve as an example.
 
 ***
 
-## Trae Blain
-
-- Site: http://traeblain.com
-- Source: https://github.com/traeblain/traeblain.com
-
-***
-
 ## Idan Kamara
 
 - Site: http://aleph.nu
@@ -184,15 +177,6 @@ highlight the features in your source that can serve as an example.
 - Source: https://bitbucket.org/earnubs/carisenda/src
 
 ***
-
-## Philippe Strauss
-
-- Site: http://www.philou.ch/
-- Features:
-    * reStructuredText + Meta only blogging
-
-***
-
 
 ## J. Seabold
 
