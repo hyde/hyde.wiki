@@ -124,6 +124,17 @@ highlight the features in your source that can serve as an example.
 - Site: http://www.prism.gatech.edu/~bkacar3
 
 ***
+## Beshr Kayali
+
+- Site: http://beshr.com
+- Uses: B-Theme
+- Source: http://github.com/beshrkayali/b
+- Features:
+    * Fabric 
+    * Responsive Design
+    * Customizable Options via settings.py file (title, description, footer links)
+
+***
 
 ## Anselm Levskaya
 
@@ -227,4 +238,3 @@ highlight the features in your source that can serve as an example.
 
 - Site: https://docs.dev.grnet.gr/
 - Uses: Bootstrap 2.0
-
