@@ -247,4 +247,5 @@ highlight the features in your source that can serve as an example.
 - Source: https://github.com/dplarson/dplarson_site
 - Uses: Bootstrap 1.4
 - Features: 
+    * Fabric
     * prettyPhoto (jquery lightbox gallery)
