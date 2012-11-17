@@ -246,4 +246,5 @@ highlight the features in your source that can serve as an example.
 - Site: http://ieng6.ucsd.edu/~dplarson/
 - Source: https://github.com/dplarson/dplarson_site
 - Uses: Bootstrap 1.4
-- Features: prettyPhoto (jquery lightbox gallery)
+- Features: 
+    * prettyPhoto (jquery lightbox gallery)
