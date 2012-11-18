@@ -249,3 +249,4 @@ highlight the features in your source that can serve as an example.
 - Features: 
     * Fabric
     * prettyPhoto (jquery lightbox gallery)
+    * Email address obfuscation (javascript; captcha-based if javascript not enabled)
