@@ -251,3 +251,10 @@ highlight the features in your source that can serve as an example.
     * prettyPhoto (jquery lightbox gallery)
     * Email address obfuscation (javascript; captcha-based if javascript not enabled)
     * MathJax
+
+***
+
+## VanguardiaSur
+
+- Site: http://vanguardiasur.com.ar
+- Source: https://github.com/diegoelsurfer/vanguardiasur-site
