@@ -258,3 +258,17 @@ highlight the features in your source that can serve as an example.
 
 - Site: http://vanguardiasur.com.ar
 - Source: https://github.com/diegoelsurfer/vanguardiasur-site
+
+
+***
+
+## Mapgears Labs
+
+- Site: http://labs.mapgears.com/
+- Source: https://github.com/mapgears/labs
+- Features: 
+    * Multilanguage
+        * upper-right "English" link go to French version of the same page and vice-versa
+        * post navigation is language aware
+        * tags are language aware
+    
