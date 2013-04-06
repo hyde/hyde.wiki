@@ -281,4 +281,17 @@ highlight the features in your source that can serve as an example.
 
 ***
 
-    
+## CanVoki.net Coder
+
+- Site: http://canvoki.net/coder
+- Author: David García Garzón
+- Features:
+   - Animated card list in archive and project pages (Html5 + CSS3)
+   - Carousel with last posts for the front page (Html5 + CSS3)
+   - Tag cloud
+   - Syntax highlighting 
+   - Statically generated comments. See https://github.com/vokimon/hyde-comments
+   - BiBTeX based bibliography. See https://groups.google.com/forum/?fromgroups=#!topic/hyde-dev/SSVH6lE6tDo
+
+***
+
