@@ -295,3 +295,12 @@ highlight the features in your source that can serve as an example.
 
 ***
 
+## Jake Vanderplas
+
+- Site: http://www.astro.washington.edu/users/vanderplas
+- Author: Jake Vanderplas
+- Source: https://github.com/jakevdp/website
+- Features:
+  - Custom theme adapted from https://github.com/orderedlist/minimal
+
+***
