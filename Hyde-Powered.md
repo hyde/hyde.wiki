@@ -304,3 +304,19 @@ highlight the features in your source that can serve as an example.
   - Custom theme adapted from https://github.com/orderedlist/minimal
 
 ***
+
+## jQuery Tools
+
+- Site: http://jquerytools.org
+- Source: https://github.com/jquerytools/site
+- Features:
+  - Grouper
+  - Mark & Refer
+
+***
+
+## Flowplayer
+
+- HTML5: http://flowplayer.org
+- Flash: http://flash.flowplayer.org
+- Demos: http://demos.flowplayer.org
