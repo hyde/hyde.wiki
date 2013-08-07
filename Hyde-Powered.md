@@ -331,3 +331,12 @@ highlight the features in your source that can serve as an example.
   - Navigation
   - Bootstrap (http://twitter.github.com/bootstrap/)
   - Fabric
+
+***
+## Weboob.org
+
+- Site: http://weboob.org/
+- Source: http://git.symlink.me/?p=weboob/website.git;a=summary
+- Features:
+  - Dynamic content from YAML configuration
+  - Advanced "listable" usage
