@@ -59,7 +59,7 @@ highlight the features in your source that can serve as an example.
 
 ## Kwpolska
 
-- Site: http://kwpolska.tk/
+- Site: http://kwpolska.tk/ _Seems to be using Nikola right now_
 - Source: https://github.com/Kwpolska/kwsblog
 
 ***
