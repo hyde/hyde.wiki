@@ -307,7 +307,7 @@ highlight the features in your source that can serve as an example.
 
 ## jQuery Tools
 
-- Site: http://jquerytools.org
+- Site: http://jquerytools.org (Upcoming)
 - Source: https://github.com/jquerytools/site
 - Features:
   - Grouper
