@@ -352,3 +352,19 @@ highlight the features in your source that can serve as an example.
   - Navigation
   - Blog
   - [Twitter Bootstrap Framework](https://github.com/twbs/bootstrap) v.3.0.0 Adapted from [Hyde-Bootstrap](https://github.com/auzigog/hyde-bootstrap)
+
+***
+## Varun Malhotra
+
+- Site: http://softvar.github.io
+- Source:
+  - Main site: https://github.com/softvar/softvar.github.io
+  - Site engine powered by hyde - https://github.com/softvar/new-site-engine
+- Features:
+  - Dynamic content from YAML configuration
+  - Plugins - *meta, sorter, tagger, syntax highlighting* and *markdown*
+  - hydedown *passthrough extension* for rendering markdown correctly
+  - Python *Fabric* and *Gruntjs* for automating various build tasks
+  - **Uses Material Design and is Responsive site**, showcased on [Materialize Framework's site](http://materializecss.com/showcase )
+  - Sidebar Navigation, Main pages with parallax effect
+  - Blog, social media sharing(as a macro) and comments powered by disqus
