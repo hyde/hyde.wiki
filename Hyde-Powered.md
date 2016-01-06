@@ -368,3 +368,12 @@ highlight the features in your source that can serve as an example.
   - **Uses Material Design and is Responsive site**, showcased on [Materialize Framework's site](http://materializecss.com/showcase )
   - Sidebar Navigation, Main pages with parallax effect
   - Blog, social media sharing(as a macro) and comments powered by disqus
+
+***
+## David Sánchez Crespillo
+
+- Site: http://sanchezcrespillo.info/david
+- Source: https://github.com/davidsanchezcrespillo/dscwebpage
+- Features:
+  - HTML5, Twitter Bootstrap 3.2.0
+  - Blog, social media links (as a macro), tag cloud.
