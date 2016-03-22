@@ -377,3 +377,9 @@ highlight the features in your source that can serve as an example.
 - Features:
   - HTML5, Twitter Bootstrap 3.2.0
   - Blog, social media links (as a macro), tag cloud.
+
+***
+## James Beardsley
+
+- Site: http://beardsley-james.github.io/blog
+- Source: https://github.com/beardsley-james/blog
