@@ -7,7 +7,7 @@ highlight the features in your source that can serve as an example.
 
 ## Cloud Panic
 
-- Site: http://cloudpanic.com
+- Site: ~~http://cloudpanic.com~~ (closed)
 - Source:  https://github.com/tipiirai/cloudpanic
 - Features:
     * Navigation
