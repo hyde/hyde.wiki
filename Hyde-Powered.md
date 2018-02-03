@@ -66,7 +66,7 @@ highlight the features in your source that can serve as an example.
 
 ## Lakshmi Vyas
 
-- Site: http://www.lakshmivyas.com
+- Site: ~~http://www.lakshmivyas.com~~ _Currently offline_
 - Source: https://github.com/lakshmivyas/lakshmivyas.com
 - Features:
     * Metadata driven sidebar
