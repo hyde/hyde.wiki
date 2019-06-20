@@ -383,3 +383,12 @@ highlight the features in your source that can serve as an example.
 
 - Site: http://beardsley-james.github.io/blog
 - Source: https://github.com/beardsley-james/blog
+
+***
+
+## Ryan Osilla
+
+- Site: https://osilla.com
+- Source: https://github.com/osilla/osilla.github.io
+
+***
