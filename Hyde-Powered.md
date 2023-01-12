@@ -18,11 +18,11 @@ highlight the features in your source that can serve as an example.
 
 ## Vincent Bernat
 
-- Site: http://luffy.cx
-- Source: https://github.com/vincentbernat/www.luffy.cx
+- Site: https://vincent.bernat.ch
+- Source: https://github.com/vincentbernat/vincent.bernat.ch
 - Features:
     * Multilanguage
-    * Blog + Disqus comments
+    * Blog + Isso comments
 
 ***
 
