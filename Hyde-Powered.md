@@ -18,8 +18,8 @@ highlight the features in your source that can serve as an example.
 
 ## Vincent Bernat
 
-- Site: https://vincent.bernat.ch
-- Source: https://github.com/vincentbernat/vincent.bernat.ch
+- Site: https://vincent.bernat.ch _Now using a custom SSG based on [pydoit](https://pydoit.org/) (like Nikola)_
+- Source: https://github.com/vincentbernat/vincent.bernat.ch/tree/70e5f639bdb46493bf7a12a4c18b351fadb3e45e
 - Features:
     * Multilanguage
     * Blog + Isso comments
